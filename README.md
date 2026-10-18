@@ -246,7 +246,7 @@ http://localhost:3000
 
 Watch the complete project walkthrough on YouTube:
 
-**https://youtu.be/278nPWZNpzY?si=aa3asagH6g1MGq-K**
+https://drive.google.com/file/d/1SHyM-sdfEQsqyUgiytxAu3d_iyi7cKeI/view?usp=sharing
 
 ---
 
