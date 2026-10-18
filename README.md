@@ -281,9 +281,6 @@ Contributions, feature requests, and suggestions are welcome. Feel free to fork 
 
 ---
 
-# 👨‍💻 Author
-
-**Mandeep Kharb**
 
 If you found this project helpful, consider giving it a ⭐ on GitHub.
 
